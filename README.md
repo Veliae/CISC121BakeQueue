@@ -191,7 +191,7 @@ Open the local URL displayed in the terminal.
 
 ## Live Application
 
-Render deployment: [INSERT RENDER LINK]
+Render deployment: https://cisc121bakequeue.onrender.com/
 
 ## Technologies Used
 
@@ -204,7 +204,7 @@ Render deployment: [INSERT RENDER LINK]
 
 ## Author
 
-Name: [YOUR FULL NAME]
+Name: Vicky Wang
 
 Course: CISC 121 - Introduction to Computing
 
